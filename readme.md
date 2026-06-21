@@ -241,13 +241,14 @@ python mcp_server.py
 ```
 
 # Start MCP Inspector
-```
+
+```bash
 mcp dev mcp_server.py
----
+```
 
 # Author
 
-**Deepak Kumar**
+**DeepakKumar**
 
 - Blockchain & Web3 Developer
 - Smart Contract Engineer
