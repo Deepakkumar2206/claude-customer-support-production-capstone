@@ -240,6 +240,9 @@ python agent.py
 python mcp_server.py
 ```
 
+# Start MCP Inspector
+```
+mcp dev mcp_server.py
 ---
 
 # Author
